@@ -1,0 +1,5 @@
+offset,sample_count,historical_p95_loss_eur,historical_worst_loss_eur,parallel_eur_up_pnl,parallel_eur_down_pnl
+0%,451,25418.45,42536.03,-37455.95,45779.5
+50%,451,12709.22,21268.02,-18727.98,22889.75
+75%,451,6354.61,10634.01,-9363.99,11444.87
+100%,451,0.0,0.0,0.0,0.0

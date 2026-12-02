@@ -1,0 +1,8 @@
+{
+  "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+JPY.EUR.SP00.A?startPeriod=2023-01-01&endPeriod=2024-12-31&format=csvdata",
+  "raw_bytes": 327637,
+  "sha256": "d169ddd4597384adba771b5730919176e7ebe66736d62bb54f2b2bce29eb53d5",
+  "processed_at_utc": "2026-12-02T19:23:14.116311+00:00",
+  "method": "European Central Bank EUR reference fixings, direct unmodified values on common dates; independently rebased chart and scenarios. ECB copyright: https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
+  "positions_and_scenarios": "Fictional demonstration inputs; not market data."
+}

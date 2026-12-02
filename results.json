@@ -1,0 +1,43 @@
+{
+  "reference_date": "2024-12-31",
+  "common_fixings": 511,
+  "historical_overlapping_joint_windows": 451,
+  "netting_buckets": 6,
+  "gross_reference_eur": 3903369.69,
+  "net_signed_reference_eur": 412015.49,
+  "stress_and_offset": [
+    {
+      "offset": "0%",
+      "sample_count": 451,
+      "historical_p95_loss_eur": 25418.45,
+      "historical_worst_loss_eur": 42536.03,
+      "parallel_eur_up_pnl": -37455.95,
+      "parallel_eur_down_pnl": 45779.5
+    },
+    {
+      "offset": "50%",
+      "sample_count": 451,
+      "historical_p95_loss_eur": 12709.22,
+      "historical_worst_loss_eur": 21268.02,
+      "parallel_eur_up_pnl": -18727.98,
+      "parallel_eur_down_pnl": 22889.75
+    },
+    {
+      "offset": "75%",
+      "sample_count": 451,
+      "historical_p95_loss_eur": 6354.61,
+      "historical_worst_loss_eur": 10634.01,
+      "parallel_eur_up_pnl": -9363.99,
+      "parallel_eur_down_pnl": 11444.87
+    },
+    {
+      "offset": "100%",
+      "sample_count": 451,
+      "historical_p95_loss_eur": 0.0,
+      "historical_worst_loss_eur": 0.0,
+      "parallel_eur_up_pnl": 0.0,
+      "parallel_eur_down_pnl": 0.0
+    }
+  ],
+  "forward_quotes_used": false
+}

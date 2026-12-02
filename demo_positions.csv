@@ -1,0 +1,10 @@
+description,currency,bucket,amount_local
+Exports receivable demo,USD,near,1200000
+Vendor payable demo,USD,near,-350000
+Exports receivable demo,USD,far,550000
+Vendor payable demo,USD,far,-430000
+Service fee payable demo,GBP,near,-400000
+Exports receivable demo,GBP,far,250000
+Vendor payable demo,GBP,far,-130000
+Import cost demo,JPY,near,-58000000
+Service receivable demo,JPY,far,28000000

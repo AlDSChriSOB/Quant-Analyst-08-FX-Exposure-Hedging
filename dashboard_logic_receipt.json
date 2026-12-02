@@ -1,0 +1,12 @@
+{
+  "engine": "v24.22.3",
+  "checks": [
+    "chart markup",
+    "filter initial count",
+    "matched row",
+    "empty state",
+    "download file exists"
+  ],
+  "passed": true,
+  "layout_verified": false
+}
